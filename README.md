@@ -268,11 +268,11 @@ Apply complete! Resources: 3 added, 0 changed, 0 destroyed.
 
 - скриншот ЛК Yandex Cloud с созданной ВМ;
 
-![VM1](img/VM1.png)
+<img width="892" height="891" alt="1 - VM11" src="https://github.com/user-attachments/assets/9d86974c-c088-4ece-8fea-ab2354f36e0a" />
 
 - скриншот успешного подключения к консоли ВМ через ssh. К OS ubuntu "out of a box, те из коробки" необходимо подключаться под пользователем ubuntu: ```"ssh ubuntu@vm_ip_address"```; Вы познакомитесь с тем как при создании ВМ кастомизировать пользователя в  блоке metadata в следующей лекции.
 
-![VM1_ssh](img/VM1_ssh.png)
+<img width="861" height="346" alt="2 - VM11_ssh — копия" src="https://github.com/user-attachments/assets/f7b632d4-dad7-42ca-94b7-da21e2022eca" />
 
 ---
 
@@ -654,7 +654,8 @@ yandex_compute_instance.platform2: Creation complete after 34s [id=fhm181a3pcuc2
 Apply complete! Resources: 1 added, 0 changed, 0 destroyed.
 ```
 
-![VM2](img/VM2.png)
+
+<img width="1806" height="254" alt="3 - VM22 — копия" src="https://github.com/user-attachments/assets/bcfffda7-2d09-40f1-b9b2-e80c2ee81e00" />
 
 ---
 
