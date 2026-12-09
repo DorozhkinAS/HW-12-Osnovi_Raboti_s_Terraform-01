@@ -272,7 +272,8 @@ Apply complete! Resources: 3 added, 0 changed, 0 destroyed.
 
 - скриншот успешного подключения к консоли ВМ через ssh. К OS ubuntu "out of a box, те из коробки" необходимо подключаться под пользователем ubuntu: ```"ssh ubuntu@vm_ip_address"```; Вы познакомитесь с тем как при создании ВМ кастомизировать пользователя в  блоке metadata в следующей лекции.
 
-<img width="861" height="346" alt="2 - VM11_ssh — копия" src="https://github.com/user-attachments/assets/f7b632d4-dad7-42ca-94b7-da21e2022eca" />
+
+<img width="861" height="346" alt="2 - VM11_ssh — копия" src="https://github.com/user-attachments/assets/dc566929-b665-4d85-95be-18de3ecda677" />
 
 ---
 
